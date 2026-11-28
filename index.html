@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Reviewer System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+
+    <!-- Overlay for Sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Reviewer</h2>
+            <p>Web Dev NC III - Learning Materials</p>
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search topics...">
+        </div>
+        <ul class="nav-links" id="navLinks">
+            
+            <!-- WEEK 1 ACCORDION -->
+            <li class="week-group">
+                <button class="week-dropdown-btn active" onclick="toggleWeek(this)">
+                    Week 1: Foundations <span class="arrow">▼</span>
+                </button>
+                <ul class="week-content show">
+                    <li><a href="#" data-target="w1day1" class="nav-item">Day 1: Website Basics <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w1day2" class="nav-item">Day 2: Workplace & Teamwork <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w1day3" class="nav-item">Day 3: Communication <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w1day4" class="nav-item">Day 4: Negotiation <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w1day5" class="nav-item">Day 5: Review & Problem-Solving <span class="check-icon">✓</span></a></li>
+                </ul>
+            </li>
+
+            <!-- WEEK 2 ACCORDION -->
+            <li class="week-group">
+                <button class="week-dropdown-btn" onclick="toggleWeek(this)">
+                    Week 2: Web Math & Safety <span class="arrow">▼</span>
+                </button>
+                <ul class="week-content">
+                    <li><a href="#" data-target="w2day1" class="nav-item">Day 1: Numbers in Web Work <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w2day2" class="nav-item">Day 2: Measuring & Estimating <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w2day3" class="nav-item">Day 3: Check & Verify Errors <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w2day4" class="nav-item">Day 4: Relevant Technologies <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w2day5" class="nav-item">Day 5: Safe Use & Troubleshooting <span class="check-icon">✓</span></a></li>
+                </ul>
+            </li>
+
+            <!-- WEEK 3 ACCORDION -->
+            <li class="week-group">
+                <button class="week-dropdown-btn" onclick="toggleWeek(this)">
+                    Week 3: Foundation Skills <span class="arrow">▼</span>
+                </button>
+                <ul class="week-content">
+                    <li><a href="#" data-target="w3day1" class="nav-item">Day 1: Critical Thinking <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w3day2" class="nav-item">Day 2: Information Literacy <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w3day3" class="nav-item">Day 3: Professional Conduct <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w3day4" class="nav-item">Day 4: Diversity & Inclusion <span class="check-icon">✓</span></a></li>
+                    <li><a href="#" data-target="w3day5" class="nav-item">Day 5: Integration & Portfolio <span class="check-icon">✓</span></a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+        <!-- =========================================
+             WEEK 1 CONTENT
+             ========================================= -->
+        
+        <!-- WEEK 1 - DAY 1 -->
+        <section id="w1day1" class="content-section active-section">
+            <h2>Week 1, Day 1: Welcome and Website Basics</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Welcome! You do not need prior experience to begin. Today, we start from zero and build confidence step by step. We will explore what a website is, how it differs from social media and mobile apps, and the basic parts of a webpage.</p>
+            </div>
+
+            <h3>1. What is a Website?</h3>
+            <p>A <strong>website</strong> is a set of pages that people open using a browser (like Chrome, Edge, Firefox, or Safari).</p>
+            
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Examples</strong>
+                    <ul>
+                        <li>School websites</li>
+                        <li>Online stores</li>
+                        <li>Government websites</li>
+                        <li>News websites</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <strong>People use websites to:</strong>
+                    <ul>
+                        <li>Read information</li>
+                        <li>Watch videos</li>
+                        <li>Fill out forms</li>
+                        <li>Buy things</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <strong>Web Developers</strong>
+                    <p>Plan, design, build, test, and improve websites.</p>
+                </div>
+            </div>
+
+            <h3>2. Website vs. Social Media vs. Mobile App</h3>
+            <ul>
+                <li><strong>Website:</strong> Opened using a browser (Chrome, Edge, Firefox, Safari).</li>
+                <li><strong>Social Media Page:</strong> A page inside a platform (Facebook, TikTok, Instagram).</li>
+                <li><strong>Mobile App:</strong> Installed on a phone from an app store or APK file.</li>
+            </ul>
+
+            <h3>3. Parts of a Simple Website Page</h3>
+            <ul>
+                <li><strong>Header:</strong> Top part of a page.</li>
+                <li><strong>Navigation:</strong> Labels or buttons for moving around.</li>
+                <li><strong>Content:</strong> Main text, images, and information.</li>
+                <li><strong>Footer:</strong> Bottom part of a page.</li>
+            </ul>
+
+            <div class="info-box yellow">
+                <h4>Important Key Terms</h4>
+                <ul>
+                    <li><strong>Homepage:</strong> Usually the first main page visitors see.</li>
+                    <li><strong>Visitor:</strong> A person who opens or uses the website.</li>
+                    <li><strong>Link:</strong> Something you click to go somewhere else.</li>
+                </ul>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Websites are accessed via browsers, unlike apps which are installed. A basic webpage has a Header, Navigation, Content, and Footer.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w1day1">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 1 - DAY 2 -->
+        <section id="w1day2" class="content-section">
+            <h2>Week 1, Day 2: Workplace and Teamwork Basics</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>A workplace is where people work together to produce something. We will explore different types of workplaces, important vocabulary, and how these connect to building a website.</p>
+            </div>
+
+            <h3>1. What is a Workplace?</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Physical Workplace</strong>
+                    <p>Office, Computer laboratory, Store, Factory, School.</p>
+                </div>
+                <div class="card">
+                    <strong>Online Workplace</strong>
+                    <p>People working together using computers and the internet.</p>
+                </div>
+                <div class="card">
+                    <strong>Training Workplace</strong>
+                    <p>Our classroom acts like a safe practice workplace.</p>
+                </div>
+            </div>
+
+            <h3>2. Workplace Words We Need</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Client</strong>
+                    <p>Person or group asking for the work.</p>
+                </div>
+                <div class="card">
+                    <strong>Task</strong>
+                    <p>One piece of work to do.</p>
+                </div>
+                <div class="card">
+                    <strong>Deadline</strong>
+                    <p>When the work must be done.</p>
+                </div>
+                <div class="card">
+                    <strong>Standard</strong>
+                    <p>Expected quality of work.</p>
+                </div>
+                <div class="card">
+                    <strong>Feedback</strong>
+                    <p>Comments to improve work.</p>
+                </div>
+            </div>
+
+            <h3>3. Connecting to a Website Project</h3>
+            <ul>
+                <li><strong>Information:</strong> What text and details should be shown?</li>
+                <li><strong>Layout:</strong> Where should text, images, and buttons go?</li>
+                <li><strong>Checking:</strong> Is the output complete, clear, and correct?</li>
+            </ul>
+            <p><em>Good teamwork makes the website easier to build.</em></p>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Workplaces can be physical, online, or training environments. Key vocabulary includes Client, Task, Deadline, Standard, and Feedback.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w1day2">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 1 - DAY 3 -->
+        <section id="w1day3" class="content-section">
+            <h2>Week 1, Day 3: Workplace Communication</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: Ask, listen, confirm, report. Good communication prevents mistakes. Today we learn how to communicate effectively with our team.</p>
+            </div>
+
+            <h3>1. The Four Key Actions</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Listen</strong>
+                    <p>Focus on the instruction. Do not interrupt.</p>
+                </div>
+                <div class="card">
+                    <strong>Ask</strong>
+                    <p>Ask when something is unclear.</p>
+                </div>
+                <div class="card">
+                    <strong>Confirm</strong>
+                    <p>Repeat the instruction in your own words.</p>
+                </div>
+                <div class="card">
+                    <strong>Report</strong>
+                    <p>Tell the right person about progress or problems.</p>
+                </div>
+            </div>
+
+            <h3>2. Clear vs. Unclear Reporting</h3>
+            <div class="info-box red">
+                <h4>Unclear Report</h4>
+                <p><em>"Sir, hindi gumagana."</em></p>
+                <p>What is not working? When did it happen? What did you try?</p>
+            </div>
+            <div class="info-box green">
+                <h4>Clearer Report</h4>
+                <p><em>"Sir Peter, the browser does not open when I double-click the icon. I tried twice at 2:15 p.m."</em></p>
+            </div>
+
+            <h3>3. Reporting a Team Issue</h3>
+            <ol>
+                <li><strong>What happened?</strong> Describe the situation without blaming.</li>
+                <li><strong>Who or what is affected?</strong> Tell what task may be delayed.</li>
+                <li><strong>What help is needed?</strong> Ask for guidance or a decision.</li>
+            </ol>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Effective communication involves Listening, Asking, Confirming, and Reporting. When reporting issues, be specific and respectful.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w1day3">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 1 - DAY 4 -->
+        <section id="w1day4" class="content-section">
+            <h2>Week 1, Day 4: Negotiation and Respectful Disagreement</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: Negotiation is finding agreement, not winning an argument. Learn how to discuss needs and limits to reach a fair agreement.</p>
+            </div>
+
+            <h3>1. What is Negotiation?</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Request</strong>
+                    <p>What someone asks for.</p>
+                </div>
+                <div class="card">
+                    <strong>Limit</strong>
+                    <p>What is possible based on time, skill, or budget.</p>
+                </div>
+                <div class="card">
+                    <strong>Agreement</strong>
+                    <p>What both sides accept as the next step.</p>
+                </div>
+            </div>
+
+            <h3>2. Negotiation Steps</h3>
+            <ol>
+                <li>Listen to the request.</li>
+                <li>Ask questions to understand the real need.</li>
+                <li>Explain limits honestly.</li>
+                <li>Offer realistic choices.</li>
+                <li>Agree on the next action.</li>
+                <li>Write down the agreement.</li>
+            </ol>
+            <div class="info-box red">
+                <h4>Important Note</h4>
+                <p><strong>Do not promise work your team cannot finish.</strong></p>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Negotiation balances Requests and Limits to reach an Agreement. It requires honesty and offering realistic choices.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w1day4">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 1 - DAY 5 -->
+        <section id="w1day5" class="content-section">
+            <h2>Week 1, Day 5: Review, Catch-up, and Problem-Solving</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Day 5 is a buffer day—a time to catch up, review, and practice again so everyone can move forward.</p>
+            </div>
+
+            <h3>1. Day 5 is a Buffer Day</h3>
+            <ul>
+                <li>Finish missing outputs.</li>
+                <li>Review important words.</li>
+                <li>Practice communication again.</li>
+                <li>Organize your learner portfolio.</li>
+                <li>Solve a simple team problem.</li>
+            </ul>
+
+            <h3>2. Four Problem-Solving Questions</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>1. What happened?</strong>
+                    <p>State the problem clearly.</p>
+                </div>
+                <div class="card">
+                    <strong>2. Why might it have happened?</strong>
+                    <p>Find possible causes.</p>
+                </div>
+                <div class="card">
+                    <strong>3. What can we do now?</strong>
+                    <p>Choose corrective action.</p>
+                </div>
+                <div class="card">
+                    <strong>4. How can we prevent it?</strong>
+                    <p>Plan prevention.</p>
+                </div>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Use Day 5 to catch up and review. Use the four problem-solving questions to resolve issues systematically.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w1day5">Mark as Reviewed</button>
+            </div>
+        </section>
+
+
+        <!-- =========================================
+             WEEK 2 CONTENT
+             ========================================= -->
+
+        <!-- WEEK 2 - DAY 1 -->
+        <section id="w2day1" class="content-section">
+            <h2>Week 2, Day 1: Numbers in Web Work</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: Math is already part of everyday life. Today, we learn where numbers appear in web-development work.</p>
+            </div>
+
+            <h3>1. You Already Use Math</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Money</strong>
+                    <p>Buying load, food, or supplies.</p>
+                </div>
+                <div class="card">
+                    <strong>Time</strong>
+                    <p>Planning travel or deadlines.</p>
+                </div>
+                <div class="card">
+                    <strong>Phone</strong>
+                    <p>Battery, data, storage, screen size.</p>
+                </div>
+                <div class="card">
+                    <strong>Quantity</strong>
+                    <p>Counting items, pages, or tasks.</p>
+                </div>
+            </div>
+
+            <h3>2. Where Numbers Appear on Websites</h3>
+            <ul>
+                <li>Prices, dates, times, ratings, quantities, page numbers.</li>
+                <li>Phone numbers, addresses, file sizes, image counts.</li>
+                <li>Screen widths, image sizes, spacing, font sizes.</li>
+                <li>Deadlines, budgets, and work estimates.</li>
+            </ul>
+
+            <h3>3. Estimate Before Calculating</h3>
+            <ol>
+                <li><strong>Estimate:</strong> A quick reasonable guess.</li>
+                <li><strong>Calculate:</strong> Use arithmetic or a tool.</li>
+                <li><strong>Check:</strong> Does the answer make sense?</li>
+            </ol>
+            <div class="info-box yellow">
+                <p><strong>Example:</strong> If 10 pictures are about 1 MB each, the total is about 10 MB.</p>
+            </div>
+
+            <h3>4. Four Operations in Web Examples</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Add (+)</strong>
+                    <p>4 text sections + 3 image sections = 7 sections.</p>
+                </div>
+                <div class="card">
+                    <strong>Subtract (-)</strong>
+                    <p>10 days deadline - 3 days passed = 7 days left.</p>
+                </div>
+                <div class="card">
+                    <strong>Multiply (×)</strong>
+                    <p>6 cards × 2 buttons = 12 buttons.</p>
+                </div>
+                <div class="card">
+                    <strong>Divide (÷)</strong>
+                    <p>24 images ÷ 4 pages = 6 images each.</p>
+                </div>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Math is essential for counting elements, managing time, and sizing images. Always Estimate, Calculate, and Check.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w2day1">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 2 - DAY 2 -->
+        <section id="w2day2" class="content-section">
+            <h2>Week 2, Day 2: Measuring and Estimating for Web Pages</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: We measure so the output fits the requirement. Learn how to measure screens, images, and files properly.</p>
+            </div>
+
+            <h3>1. What is Measurement?</h3>
+            <p>Measurement tells us the size, amount, distance, or time of something. In web work, we measure screens, images, spaces, text size, and file size.</p>
+
+            <h3>2. Useful Measurement Words</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Width</strong>
+                    <p>How wide something is.</p>
+                </div>
+                <div class="card">
+                    <strong>Height</strong>
+                    <p>How tall something is.</p>
+                </div>
+                <div class="card">
+                    <strong>Space</strong>
+                    <p>Room around or between items.</p>
+                </div>
+                <div class="card">
+                    <strong>File size</strong>
+                    <p>How much storage a file uses.</p>
+                </div>
+            </div>
+
+            <h3>3. Common Units in Web Learning</h3>
+            <ul>
+                <li><strong>cm (Centimeter):</strong> Used for physical objects and paper.</li>
+                <li><strong>px (Pixel):</strong> Used for screen design size.</li>
+                <li><strong>MB (Megabyte):</strong> Used for file size.</li>
+                <li><strong>min (Minutes):</strong> Used for time estimates.</li>
+            </ul>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Measurement helps ensure designs fit the screen. Key units are Pixels (px) for screens and Megabytes (MB) for files.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w2day2">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 2 - DAY 3 -->
+        <section id="w2day3" class="content-section">
+            <h2>Week 2, Day 3: Check, Verify, and Report Errors</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: Finding mistakes early is part of quality work. Learn a routine to check work and report errors properly.</p>
+            </div>
+
+            <h3>1. The Checking Routine</h3>
+            <ol>
+                <li><strong>Estimate:</strong> What answer seems reasonable?</li>
+                <li><strong>Calculate:</strong> Use the correct operation or tool.</li>
+                <li><strong>Verify:</strong> Check against the requirement.</li>
+                <li><strong>Report:</strong> Tell the right person if there is an error.</li>
+            </ol>
+
+            <h3>2. Common Beginner Errors</h3>
+            <ul>
+                <li><strong>Wrong unit:</strong> cm instead of pixel, MB instead of GB.</li>
+                <li><strong>Wrong count:</strong> Missing one page, image, or section.</li>
+                <li><strong>Wrong deadline:</strong> Confusing morning and afternoon.</li>
+                <li><strong>Wrong requirement:</strong> Doing a nice output but missing what the client asked for.</li>
+            </ul>
+
+            <h3>3. Correction Report</h3>
+            <div class="grid-container">
+                <div class="card" style="border-left: 3px solid #ef4444;">
+                    <strong>What happened?</strong>
+                    <p>Describe the error.</p>
+                </div>
+                <div class="card" style="border-left: 3px solid #3b82f6;">
+                    <strong>What I checked</strong>
+                    <p>Measurement, count, unit, or requirement.</p>
+                </div>
+                <div class="card" style="border-left: 3px solid #10b981;">
+                    <strong>What I corrected</strong>
+                    <p>The action taken.</p>
+                </div>
+                <div class="card" style="border-left: 3px solid #eab308;">
+                    <strong>Help needed</strong>
+                    <p>Ask clearly if unresolved.</p>
+                </div>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Always Verify your work against requirements. If an error occurs, use the Correction Report format to inform the team clearly.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w2day3">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 2 - DAY 4 -->
+        <section id="w2day4" class="content-section">
+            <h2>Week 2, Day 4: Choosing Relevant Technologies</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: The right tool helps us do the work safely and correctly. Learn about hardware, software, and choosing the best tools.</p>
+            </div>
+
+            <h3>1. What is Technology?</h3>
+            <p>Technology is a tool, device, software, or system that helps us do work. (e.g., Phone, computer, calculator, printer, browser).</p>
+
+            <h3>2. Hardware, Software, and Online Services</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Hardware</strong>
+                    <p>Physical parts you can touch: computer, mouse, keyboard, monitor.</p>
+                </div>
+                <div class="card">
+                    <strong>Software</strong>
+                    <p>Programs or apps: browser, editor, calculator.</p>
+                </div>
+                <div class="card">
+                    <strong>Online service</strong>
+                    <p>Tools used through the internet: email, search, cloud storage.</p>
+                </div>
+            </div>
+
+            <h3>3. Browser, Search Engine, Website, App</h3>
+            <ul>
+                <li><strong>Browser:</strong> Program for opening websites (Chrome, Edge, Firefox).</li>
+                <li><strong>Search engine:</strong> Helps find information (Google Search).</li>
+                <li><strong>Website:</strong> Pages you open and use in a browser.</li>
+                <li><strong>App:</strong> Software installed on a phone or computer.</li>
+            </ul>
+
+            <h3>4. Choosing the Right Tool</h3>
+            <ol>
+                <li><strong>Task:</strong> What needs to be done?</li>
+                <li><strong>Tool:</strong> What technology can do it?</li>
+                <li><strong>Fit:</strong> Is it appropriate, available, and safe?</li>
+                <li><strong>Backup:</strong> What will we do if it fails?</li>
+            </ol>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Web developers use various technologies. Know the difference between a browser, search engine, website, and app, and choose tools based on task and fit.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w2day4">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 2 - DAY 5 -->
+        <section id="w2day5" class="content-section">
+            <h2>Week 2, Day 5: Safe Use, 5S, and Troubleshooting</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: Good workers take care of tools and report problems clearly. Focus on workplace safety, 5S methodology, and basic troubleshooting.</p>
+            </div>
+
+            <h3>1. Safe Technology Use</h3>
+            <ul>
+                <li>Use devices only for assigned training tasks.</li>
+                <li>Keep passwords private.</li>
+                <li>Do not download unknown files.</li>
+                <li>Handle cables, mouse, keyboard, and monitor carefully.</li>
+                <li>Report damage or errors early.</li>
+            </ul>
+
+            <h3>2. 5S for Our Learning Space</h3>
+            <p>A clean workspace helps us think clearly and avoid mistakes.</p>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>1. Sort</strong>
+                    <p>Remove what is not needed.</p>
+                </div>
+                <div class="card">
+                    <strong>2. Set in order</strong>
+                    <p>Put tools and files where they belong.</p>
+                </div>
+                <div class="card">
+                    <strong>3. Shine</strong>
+                    <p>Keep area clean.</p>
+                </div>
+                <div class="card">
+                    <strong>4. Standardize</strong>
+                    <p>Use common rules.</p>
+                </div>
+                <div class="card">
+                    <strong>5. Sustain</strong>
+                    <p>Repeat the habit daily.</p>
+                </div>
+            </div>
+
+            <h3>3. Basic Troubleshooting Routine</h3>
+            <ol>
+                <li><strong>Stop:</strong> Do not panic or click many times.</li>
+                <li><strong>Observe:</strong> What exactly is happening?</li>
+                <li><strong>Check simple things:</strong> Power, cable, saved file, correct window.</li>
+                <li><strong>Ask/Report:</strong> Explain what happened and what you tried.</li>
+            </ol>
+
+            <div class="info-box yellow">
+                <h4>Example Technology Report</h4>
+                <p><em>"The mouse is connected, but the pointer does not move. I checked the cable and tried another USB port. I need help testing another mouse."</em></p>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Practice safe habits and apply the 5S method to keep your workspace clean. Use the 4-step troubleshooting routine (Stop, Observe, Check, Ask) when errors occur.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w2day5">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- =========================================
+             WEEK 3 CONTENT
+             ========================================= -->
+
+        <!-- WEEK 3 - DAY 1 -->
+        <section id="w3day1" class="content-section">
+            <h2>Week 3, Day 1: Critical Thinking</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: Good questions lead to better decisions. Critical thinking means slowing down before deciding. It is about analyzing a situation rather than just accepting the first answer.</p>
+            </div>
+
+            <h3>1. What is Critical Thinking?</h3>
+            <p>It is the process of evaluating information to make a sound decision. As a developer, before you fix a website problem, you must describe it clearly first.</p>
+            <ul>
+                <li><strong>Ask:</strong> What is really happening?</li>
+                <li><strong>Check:</strong> What information do I have?</li>
+                <li><strong>Think:</strong> What choices are available?</li>
+                <li><strong>Decide:</strong> What is the safest and most useful next step?</li>
+            </ul>
+
+            <h3>2. The Question Ladder</h3>
+            <p>Use these questions to understand a situation better. Better questions usually create better outputs.</p>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>1. What?</strong>
+                    <p>What happened? What was requested? What is missing?</p>
+                </div>
+                <div class="card">
+                    <strong>2. Why?</strong>
+                    <p>Why might it have happened? Why is it important?</p>
+                </div>
+                <div class="card">
+                    <strong>3. How?</strong>
+                    <p>How can we check? How can we improve?</p>
+                </div>
+                <div class="card">
+                    <strong>4. What next?</strong>
+                    <p>What should we do first? What evidence do we need?</p>
+                </div>
+            </div>
+
+            <h3>3. Claim, Reason, Evidence</h3>
+            <p>A good answer is not only an opinion. Use this formula to support your ideas:</p>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Claim</strong>
+                    <p>What you say or believe.<br><em>Example: "This homepage is clear."</em></p>
+                </div>
+                <div class="card">
+                    <strong>Reason</strong>
+                    <p>Why you think it is true.<br><em>Example: "The visitor can see the programs and contact details."</em></p>
+                </div>
+                <div class="card">
+                    <strong>Evidence</strong>
+                    <p>What shows it is true.<br><em>Example: "The checklist marks all requested items present."</em></p>
+                </div>
+            </div>
+            <div class="info-box yellow">
+                <p><strong>Formula:</strong> I think <em>[Claim]</em> because <em>[Reason]</em>. My evidence is <em>[Evidence]</em>.</p>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Critical thinking involves pausing to assess a situation using the Question Ladder (What, Why, How, What next). Always back up your claims with valid reasons and evidence.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w3day1">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 3 - DAY 2 -->
+        <section id="w3day2" class="content-section">
+            <h2>Week 3, Day 2: Information Literacy</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: Not all information is equally useful. Today we learn how to gather, evaluate, and organize information responsibly.</p>
+            </div>
+
+            <h3>1. What is Information?</h3>
+            <p>Information helps us understand, decide, and act. Good web work uses the right information, not just any information.</p>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Text</strong>
+                    <p>Instructions, announcements, articles, messages.</p>
+                </div>
+                <div class="card">
+                    <strong>Numbers</strong>
+                    <p>Dates, prices, sizes, file sizes, deadlines.</p>
+                </div>
+                <div class="card">
+                    <strong>Images</strong>
+                    <p>Photos, screenshots, icons, diagrams, posters.</p>
+                </div>
+                <div class="card">
+                    <strong>People</strong>
+                    <p>Trainer, client, supervisor, teammates, users.</p>
+                </div>
+            </div>
+
+            <h3>2. Source Check: Who, When, Why?</h3>
+            <p>Before using information, check the source. If the source is unclear, be careful before using it.</p>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Who?</strong>
+                    <p>Who created or provided this information?</p>
+                </div>
+                <div class="card">
+                    <strong>When?</strong>
+                    <p>When was it created or updated?</p>
+                </div>
+                <div class="card">
+                    <strong>Why?</strong>
+                    <p>Why was it made? To inform, sell, entertain, or persuade?</p>
+                </div>
+            </div>
+
+            <h3>3. Organize Information</h3>
+            <p>Organized information is easier to use and check. Group similar information together and use clear labels.</p>
+            <ul>
+                <li>Keep important details easy to find.</li>
+                <li>Remove duplicates and unclear items.</li>
+                <li>Write the source when needed.</li>
+            </ul>
+
+            <h3>4. Copying vs. Using Information Responsibly</h3>
+            <div class="info-box red">
+                <h4>Not Okay</h4>
+                <p>Copying someone's text, image, or design and pretending it is yours.</p>
+            </div>
+            <div class="info-box green">
+                <h4>Better (Professional Habit)</h4>
+                <p>Use information to understand the topic, then write in your own words and credit the source when needed. Do not copy blindly. Check, rewrite, and acknowledge.</p>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Evaluate all information sources (Who, When, Why). Organize your data with clear labels. Always use information responsibly by rewriting and acknowledging sources instead of copying blindly.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w3day2">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 3 - DAY 3 -->
+        <section id="w3day3" class="content-section">
+            <h2>Week 3, Day 3: Professional Conduct</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: How we behave affects the work and the team. Professional conduct can be practiced even by beginners.</p>
+            </div>
+
+            <h3>1. What does Professional Mean?</h3>
+            <p>Being professional means being reliable, respectful, and responsible.</p>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Reliable</strong>
+                    <p>You try to do what you said you would do.</p>
+                </div>
+                <div class="card">
+                    <strong>Respectful</strong>
+                    <p>You treat people properly even when stressed.</p>
+                </div>
+                <div class="card">
+                    <strong>Responsible</strong>
+                    <p>You take care of work, data, equipment, and time.</p>
+                </div>
+            </div>
+
+            <h3>2. Professional Habits in Training</h3>
+            <ul>
+                <li>Arrive and return from breaks on time.</li>
+                <li>Listen when instructions are given.</li>
+                <li>Ask when unclear instead of guessing.</li>
+                <li>Keep your workspace clean.</li>
+                <li>Do your own work and help respectfully.</li>
+                <li>Report problems early.</li>
+            </ul>
+            <div class="info-box yellow">
+                <h4>Reminder</h4>
+                <p>Being professional does not mean being perfect. It means improving and being accountable.</p>
+            </div>
+
+            <h3>3. Digital Responsibility</h3>
+            <p>Web work involves files, accounts, messages, and data. Responsible technology use is part of professional conduct.</p>
+            <ul>
+                <li><strong>Protect accounts:</strong> Do not share passwords. Log out when needed.</li>
+                <li><strong>Protect files:</strong> Save in the right folder. Do not delete others' work.</li>
+                <li><strong>Protect people:</strong> Do not post classmates' photos or information without permission.</li>
+            </ul>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Professionalism means being reliable, respectful, and responsible. Practice good habits (punctuality, cleanliness, honesty) and maintain digital responsibility by protecting accounts, files, and people's privacy.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w3day3">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 3 - DAY 4 -->
+        <section id="w3day4" class="content-section">
+            <h2>Week 3, Day 4: Diversity and Inclusion</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: Good teams respect different people and different users. Today we learn how to work inclusively and design websites that are accessible to everyone.</p>
+            </div>
+
+            <h3>1. What is Diversity?</h3>
+            <p>Diversity means people are not all the same. People may differ in age, language, culture, beliefs, learning speed, skills, personality, and experience. Respect means we work together without insulting, excluding, or stereotyping others.</p>
+            <div class="info-box yellow">
+                <h4>Important</h4>
+                <p>We do not need to know private details about people to treat them with respect.</p>
+            </div>
+
+            <h3>2. Inclusive Teamwork</h3>
+            <p>Different strengths can help the group. A good team gives each person a useful role.</p>
+            <div class="grid-container">
+                <div class="card">
+                    <strong>Quiet Learner</strong>
+                    <p>May be good at careful checking.</p>
+                </div>
+                <div class="card">
+                    <strong>Fast Learner</strong>
+                    <p>Can help explain, but should not dominate.</p>
+                </div>
+                <div class="card">
+                    <strong>New Learner</strong>
+                    <p>May ask questions that reveal unclear instructions.</p>
+                </div>
+            </div>
+
+            <h3>3. Inclusive Websites</h3>
+            <p>Websites should be usable by different people. In web work, we also think about the different users who will visit the site.</p>
+            <ul>
+                <li>Use clear words when possible.</li>
+                <li>Make text readable.</li>
+                <li>Use labels, not only color (e.g., because some people see colors differently, do not rely only on color to explain meaning).</li>
+                <li>Add helpful descriptions for images later when we code.</li>
+                <li>Avoid insulting or excluding groups of people.</li>
+            </ul>
+
+            <h3>4. Respectful Language</h3>
+            <p>Words can help or hurt teamwork. Respectful feedback improves the output without attacking the person.</p>
+            <div class="grid-container">
+                <div class="card" style="border-left: 3px solid #ef4444;">
+                    <strong>Avoid</strong>
+                    <p>Insults, labels, mocking mistakes, "Ang hina mo naman".</p>
+                </div>
+                <div class="card" style="border-left: 3px solid #10b981;">
+                    <strong>Use Instead</strong>
+                    <p>"Let us try again."<br>"Which part is unclear?"<br>"I can show the step."</p>
+                </div>
+                <div class="card">
+                    <strong>Feedback Formula</strong>
+                    <p>Specific, Kind, Useful, Focused on the work.</p>
+                </div>
+            </div>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Diversity means recognizing our differences. Inclusive teamwork assigns useful roles based on strengths. Web developers must build inclusive websites (clear text, labels, not just color) and use respectful language in feedback.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w3day4">Mark as Reviewed</button>
+            </div>
+        </section>
+
+        <!-- WEEK 3 - DAY 5 -->
+        <section id="w3day5" class="content-section">
+            <h2>Week 3, Day 5: Integration and Portfolio</h2>
+
+            <div class="info-box blue">
+                <h4>Topic Overview</h4>
+                <p>Theme: We combine thinking, information, conduct, and respect. Day 5 is a buffer day to integrate the foundational skills learned this week into your portfolio.</p>
+            </div>
+
+            <h3>1. Integrating the Week's Lessons</h3>
+            <p>This week was about soft skills that are crucial for technical work. Here is how they connect:</p>
+            <ul>
+                <li><strong>Critical Thinking:</strong> You use this when debugging code or evaluating a client's request.</li>
+                <li><strong>Information Literacy:</strong> You use this when researching how to solve a coding problem or checking if a design asset is free to use.</li>
+                <li><strong>Professional Conduct:</strong> You use this by meeting deadlines, communicating clearly, and protecting client data.</li>
+                <li><strong>Diversity & Inclusion:</strong> You use this when designing websites that everyone can use and collaborating respectfully with teammates.</li>
+            </ul>
+
+            <h3>2. Portfolio Integration</h3>
+            <p>As a buffer day, use this time to organize your portfolio. Your portfolio is proof of your skills.</p>
+            <ul>
+                <li><strong>Review:</strong> Go back through your outputs for Week 1, Week 2, and Week 3.</li>
+                <li><strong>Reflect:</strong> Write a short paragraph for each major task explaining <em>how</em> you solved a problem (Critical Thinking) or <em>how</em> you ensured your work was original (Information Literacy).</li>
+                <li><strong>Organize:</strong> Ensure your files are named correctly and saved in the right folders (Professional Conduct).</li>
+            </ul>
+
+            <div class="info-box green">
+                <h4>Summary</h4>
+                <p>Day 5 is for reflection and organization. Combine the critical thinking, information literacy, professional conduct, and inclusivity skills you've learned by updating and organizing your learner portfolio.</p>
+            </div>
+
+            <div class="action-bar">
+                <button class="mark-read-btn btn btn-primary" data-target="w3day5">Mark as Reviewed</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // =========================================
+        // SIDEBAR ACCORDION LOGIC
+        // =========================================
+        function toggleWeek(button) {
+            button.classList.toggle('active');
+            const content = button.nextElementSibling;
+            
+            if (content.classList.contains('show')) {
+                content.classList.remove('show');
+            } else {
+                content.classList.add('show');
+            }
+        }
+
+        // =========================================
+        // NAVIGATION & TABS
+        // =========================================
+        const navItems = document.querySelectorAll('.nav-item');
+        const contentSections = document.querySelectorAll('.content-section');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const sidebar = document.getElementById('sidebar');
+        const sidebarOverlay = document.getElementById('sidebarOverlay');
+
+        function switchTab(targetId) {
+            contentSections.forEach(section => section.classList.remove('active-section'));
+            navItems.forEach(item => item.classList.remove('active'));
+
+            document.getElementById(targetId).classList.add('active-section');
+            
+            const activeNav = document.querySelector(`.nav-item[data-target="${targetId}"]`);
+            if(activeNav) activeNav.classList.add('active');
+
+            // Close sidebar and overlay on mobile
+            if (window.innerWidth <= 900) {
+                sidebar.classList.remove('open');
+                sidebarOverlay.classList.remove('active');
+            }
+            window.scrollTo(0, 0);
+        }
+
+        navItems.forEach(item => {
+            item.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = e.currentTarget.getAttribute('data-target');
+                switchTab(targetId);
+            });
+        });
+
+        // Mobile menu toggle logic
+        mobileMenuBtn.addEventListener('click', () => {
+            sidebar.classList.toggle('open');
+            if (sidebar.classList.contains('open')) {
+                sidebarOverlay.classList.add('active');
+            } else {
+                sidebarOverlay.classList.remove('active');
+            }
+        });
+
+        // Close sidebar when clicking the overlay
+        sidebarOverlay.addEventListener('click', () => {
+            sidebar.classList.remove('open');
+            sidebarOverlay.classList.remove('active');
+        });
+
+        // =========================================
+        // PROGRESS TRACKING (Mark as Read)
+        // =========================================
+        const markReadBtns = document.querySelectorAll('.mark-read-btn');
+        let progress = JSON.parse(localStorage.getItem('reviewerProgressClean')) || {};
+
+        function updateProgressUI() {
+            document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('completed'));
+            document.querySelectorAll('.mark-read-btn').forEach(btn => {
+                btn.classList.remove('completed');
+                btn.textContent = 'Mark as Reviewed';
+            });
+
+            Object.keys(progress).forEach(dayId => {
+                if (progress[dayId]) {
+                    const navLink = document.querySelector(`.nav-item[data-target="${dayId}"]`);
+                    const btn = document.querySelector(`.mark-read-btn[data-target="${dayId}"]`);
+                    
+                    if (navLink) navLink.classList.add('completed');
+                    if (btn) {
+                        btn.classList.add('completed');
+                        btn.textContent = '✓ Reviewed';
+                    }
+                }
+            });
+        }
+
+        markReadBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const dayId = e.target.getAttribute('data-target');
+                progress[dayId] = !progress[dayId]; 
+                localStorage.setItem('reviewerProgressClean', JSON.stringify(progress));
+                updateProgressUI();
+            });
+        });
+
+        updateProgressUI();
+
+        // =========================================
+        // SEARCH FUNCTIONALITY
+        // =========================================
+        const searchInput = document.getElementById('searchInput');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            navItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                const listItem = item.parentElement;
+                
+                if (text.includes(searchTerm)) {
+                    listItem.style.display = 'block';
+                    if (searchTerm.length > 0) {
+                        const weekContent = listItem.closest('.week-content');
+                        if (weekContent) weekContent.classList.add('show');
+                    }
+                } else {
+                    listItem.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
